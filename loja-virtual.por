@@ -108,6 +108,7 @@ programa {
 					escreva("Escolha o item para alterar a quantidade: ")
 					leia(opcao_crud)
 
+
 					se (opcao_crud == 1)
 					{
 						estoque_prod1 = estoque_prod1 + qtd_carrinho_prod1
